@@ -1,6 +1,8 @@
 # Анализ вакансий в России
 
-[Запросы для PostgreSQL](vacancies.sql) · [Открытые данные Роструда](https://trudvsem.ru/opendata)
+**PostgreSQL**
+
+[SQL-запросы](vacancies.sql) · [Открытые данные Роструда](https://trudvsem.ru/opendata)
 
 Запросы к таблице `public.vacancies` сравнивают число объявлений, количество рабочих мест и зарплаты по регионам.
 
